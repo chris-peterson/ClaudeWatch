@@ -5,6 +5,7 @@ description: >
   block and ask, turn a rule or a whole rule set off, or restore the shipped
   tier, kept in an overrides file that survives plugin upgrades.
 disable-model-invocation: true
+background: false
 ---
 
 ClaudeWatch ships its rules in `watches/watch-*.yml`, inside the plugin's

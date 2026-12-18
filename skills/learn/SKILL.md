@@ -5,6 +5,7 @@ description: >
   blocks that get in the way, and propose overrides (move a rule between ask and
   block, or turn it off) reviewed as one batch, then reset the log.
 disable-model-invocation: true
+background: false
 ---
 
 # ClaudeWatch — learn
@@ -172,7 +173,8 @@ Claude Code 2.1.319 adds two more outcomes, per its changelog:
   continues.
 - **`auto` runs the `ask` unprompted only where the auto-mode server check is
   reachable.** With telemetry or feature flags off (including behind LLM
-  gateways), calls the server can't check are asked about or denied, unless
+  gateways), calls the server can't check are asked about or denied (asked about in
+  more cases since Claude Code 2.1.339), unless
   `CLAUDE_CODE_AUTO_MODE_SERVER=0` keeps the built-in classifier. Claude Code
   2.1.327 announced an upcoming release removes that fallback, so don't offer
   it as a lasting fix.

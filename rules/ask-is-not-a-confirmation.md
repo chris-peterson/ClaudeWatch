@@ -8,7 +8,8 @@ configured, and the hook cannot tell which case it is in. Known cases:
   resolve against
   ([claude-code#89561](https://github.com/anthropics/claude-code/issues/89561)).
   With telemetry or feature flags off, including behind an LLM gateway, Claude
-  Code 2.1.319 asks about or denies calls the server can't check instead.
+  Code 2.1.319 asks about or denies calls the server can't check instead, and
+  since 2.1.339 asks in more of those cases rather than denying.
   `auto` is also where a session with no permission mode configured starts,
   unless the organization's server-managed settings set a `defaultMode` (Claude
   Code 2.1.326); if the user expects ClaudeWatch to prompt, tell them to set
@@ -17,7 +18,9 @@ configured, and the hook cannot tell which case it is in. Known cases:
   subagents and teammates included, and the turn continues (Claude Code
   2.1.319).
 - **Headless `-p` denies it.** Nothing can answer, so the call fails closed and
-  the command has no path forward.
+  the command has no path forward. In `auto`, a run whose safety check couldn't
+  judge an action also ends with `is_error: true` and exit 1 (Claude Code
+  2.1.337).
 - **A mod's own tool call denies it.** `$.tool.call` opens no prompt, so the
   call does not run (Claude Code 2.1.321).
 

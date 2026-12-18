@@ -1,7 +1,7 @@
 {
   "name": "ClaudeWatch",
   "version": "1.0.1",
-  "description": "Screens every shell command and every file Claude writes, before either lands. Blocks the dangerous, asks on anything that changes state.",
+  "description": "Superseded by lookout: install lookout, then uninstall ClaudeWatch. Screens every shell command and every file Claude writes, before either lands.",
   "author": {
     "name": "chris-peterson"
   },

@@ -1,5 +1,16 @@
 # ClaudeWatch
 
+> [!WARNING]
+> **ClaudeWatch is deprecated. Its lineage continues in [lookout](https://github.com/chris-peterson/lookout)**, which gets every new release.
+> Switch over, using the marketplace you installed ClaudeWatch from:
+>
+> ```sh
+> claude plugin install lookout@<marketplace>
+> claude plugin uninstall ClaudeWatch@<marketplace>
+> ```
+>
+> lookout copies your rule overrides on its first session. Don't run both: each would screen every call, so you'd answer each ask twice.
+
 **ClaudeWatch:** agents move fast; watch them closely.
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?logo=claudecode&logoColor=white)

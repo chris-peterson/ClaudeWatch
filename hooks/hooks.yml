@@ -14,6 +14,9 @@ hooks:
     command: 'bash "${CLAUDE_PLUGIN_ROOT}/hooks/emit-rules.sh"'
     description: Emit ClaudeWatch's ambient guidance into context.
   - event: SessionStart
+    command: 'python3 "${CLAUDE_PLUGIN_ROOT}/scripts/deprecation.py"'
+    description: Tells the user ClaudeWatch is replaced by lookout, with the commands that switch over.
+  - event: SessionStart
     command: 'python3 "${CLAUDE_PLUGIN_ROOT}/scripts/overrides.py" session-start'
     description: Logs how the user's rule overrides differ from the shipped rules, and warns when the overrides file is broken or stale.
   - event: UserPromptSubmit

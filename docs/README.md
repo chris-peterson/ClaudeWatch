@@ -10,6 +10,15 @@
 
 </div>
 
+> [!WARNING]
+> **ClaudeWatch is deprecated. Its lineage continues in [lookout](https://chris-peterson.github.io/lookout/#/)**, which gets every new release.
+> Switch over, using the marketplace you installed ClaudeWatch from:
+>
+> ```sh
+> claude plugin install lookout@<marketplace>
+> claude plugin uninstall ClaudeWatch@<marketplace>
+> ```
+
 Claude Code's built-in permission system uses naive string matching that [fails for compound commands, heredocs, and flag reordering](https://github.com/anthropics/claude-code/issues/30519). A block rule on `git push --force` won't catch `git push -f`. A block rule on `git commit` won't fire when the command is `git add . && git commit -m "oops"`.
 
 `ClaudeWatch` solves this by intercepting every `Bash` and `Monitor` tool call (and the code Claude writes to disk via `Write`/`Edit`) and matching against regex rules loaded from YAML config files. The engine auto-discovers all `*.yml` files in the `watches/` directory. Each file is a *rule set*, a group of patterns guarding one domain (git, secrets, package installs, and so on), so adding protection for a new domain means dropping in another YAML file, with no engine change.

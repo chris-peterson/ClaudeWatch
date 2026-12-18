@@ -2,12 +2,29 @@
 
 ## Unreleased
 
+### Breaking
+
+- ClaudeWatch is deprecated and this is its last release. Its lineage
+  continues in [lookout](https://github.com/chris-peterson/lookout), which
+  gets every release from here on. Each session now starts with a notice that
+  names the commands to switch over, for the marketplace you installed
+  ClaudeWatch from: `claude plugin install lookout@<marketplace>`, then
+  `claude plugin uninstall ClaudeWatch@<marketplace>`. lookout copies your
+  rule overrides on its first session. ClaudeWatch keeps screening until you
+  uninstall it, and with both installed the notice asks only for the
+  uninstall, since each would screen every call.
+
 ### Other
 
 - The docs qualify `auto` as the default for a session with no permission
   mode configured: as of Claude Code 2.1.326, a session takes the
   organization's server-managed `defaultMode` once settings load. The ambient
   note, README, `/ClaudeWatch:learn`, and `SPEC.md` `[OUT-04]` carry it.
+- The docs track two Claude Code changes to whether an `ask` reaches you. An
+  `auto` session that can't reach the server check asks in more cases instead
+  of denying (2.1.339; 2.1.337 in VS Code, Desktop, and background agents). A
+  headless `auto` run whose safety check couldn't judge an action now ends
+  with an error and exit 1 (2.1.337).
 
 ## 1.0.1
 

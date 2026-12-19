@@ -20,6 +20,10 @@
   mode configured: as of Claude Code 2.1.326, a session takes the
   organization's server-managed `defaultMode` once settings load. The ambient
   note, README, `/ClaudeWatch:learn`, and `SPEC.md` `[OUT-04]` carry it.
+- The README and `/ClaudeWatch:learn` say that
+  `CLAUDE_CODE_AUTO_MODE_SERVER=0`, which keeps auto mode's built-in
+  classifier where the server check can't run, is going away in an upcoming Claude Code release (announced in
+  2.1.327), and the skill no longer offers it as a lasting fix.
 - The docs track two Claude Code changes to whether an `ask` reaches you. An
   `auto` session that can't reach the server check asks in more cases instead
   of denying (2.1.339; 2.1.337 in VS Code, Desktop, and background agents). A

@@ -8,7 +8,7 @@
 # and the pages URL, so renaming would break installed references. Accepted
 # convention exception — not a finding to re-raise.
 name: ClaudeWatch
-version: 1.0.1
+version: 1.0.2
 description: "Superseded by lookout: install lookout, then uninstall ClaudeWatch. Screens every shell command and every file Claude writes, before either lands."
 author: chris-peterson
 repository: https://github.com/chris-peterson/ClaudeWatch
